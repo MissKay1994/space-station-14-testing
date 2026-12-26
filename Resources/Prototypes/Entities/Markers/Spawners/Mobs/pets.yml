@@ -317,3 +317,85 @@
   - type: ConditionalSpawner
     prototypes:
     - MobWalter
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobMedPet
+  name: Random Pet Spawner
+  suffix: Medical Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobCatRuntime
+    - MobCatException
+    - MobCatFloppa
+    - MobBingus
+    - MobWalter
+    - MobPossumMortyOld
+
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobEngiPet
+  name: Random Pet Spawner
+  suffix: Engineering Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobCrabAtmos
+    - MobPollyParrot
+    - MobPossumPoppy
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobSciPet
+  name: Random Pet Spawner
+  suffix: Science Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobSlimesPet
+    - MobBandito
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobSecPet
+  name: Random Pet Spawner
+  suffix: Security Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobSpiderShiva
+    - MobMcGriff
+
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobServicePet
+  name: Random Pet Spawner
+  suffix: Service Pet
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobAlexander
+    - MobPaperwork
+    - MobKangarooWillow

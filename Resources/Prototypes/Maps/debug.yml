@@ -42,3 +42,23 @@
         - type: StationJobs
           availableJobs:
             ChiefEngineer: [ -1, -1 ]
+
+- type: gameMap
+  id: Planet
+  mapName: Planet Station
+  mapPath: /Maps/Test/planetstation.yml
+  maxRandomOffset: 0
+  randomRotation: false
+  minPlayers: 0
+  stations:
+    Planet:
+      stationProto: StandardNanotrasenStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: "Planet"
+        - type: StationJobs
+          availableJobs:
+            Captain: [ -1, -1 ]
+        - type: StationBiome
+          biome: Snow
+          mapLightColor: White
